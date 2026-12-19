@@ -2,6 +2,8 @@ Revision history for Perl module Tiffany
 
 {{$NEXT}}
 
+    - Added GitHub Actions CI (Linux, latest Perl) with SHA-pinned actions and dependabot
+
 1.01 2013-09-04T02:47:07Z
 
     - minil migrate
